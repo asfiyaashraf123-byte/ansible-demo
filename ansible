@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML, CSS & JS Example</title>
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Click Counter</h1>
+    <p id="count-display">0</p>
+    <div class="buttons">
+      <button id="decrease-btn">-</button>
+      <button id="reset-btn">Reset</button>
+      <button id="increase-btn">+</button>
+    </div>
+  </div>
+
+  <!-- Link to JavaScript (placed at the end so HTML loads first) -->
+  <script src="script.js"></script>
+</body>
+</html>
